@@ -965,6 +965,9 @@ body.menu-open .nav {
 	}
 }
 
+.people--next {
+	margin-top: 18px;
+}
 .committee__org {
 	font-family: var(--f-mono);
 	font-size: 0.74rem;
@@ -2165,7 +2168,7 @@ body.menu-open .nav {
 }
 .venues {
 	display: grid;
-	grid-template-columns: 1fr 1fr;
+	grid-template-columns: 1fr;
 	gap: 28px;
 	margin-top: 28px;
 }
@@ -2174,7 +2177,7 @@ body.menu-open .nav {
 }
 .venues img {
 	width: 100%;
-	aspect-ratio: 16/9;
+	aspect-ratio: 21/8;
 	object-fit: cover;
 	border-radius: var(--r-lg);
 	border: 1px solid var(--line);

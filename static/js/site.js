@@ -112,7 +112,7 @@
 		"BEGIN:VEVENT",
 		"UID:taller-anl-edp-2027@utp.edu.co",
 		"DTSTAMP:20261101T000000Z",
-		"DTSTART;VALUE=DATE:20270602",
+		"DTSTART;VALUE=DATE:20270603",
 		"DTEND;VALUE=DATE:20270606",
 		"SUMMARY:VIII Taller de Análisis No Lineal y EDP",
 		"LOCATION:Universidad Tecnológica de Pereira\\, Pereira\\, Colombia",
